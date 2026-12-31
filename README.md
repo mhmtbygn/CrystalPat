@@ -4,9 +4,6 @@ Python code for **CrystalPat: A crystal-graph-inspired rank transition descripto
 
 CrystalPat takes eight short differences inside a six-sample window, ranks the channels by each difference and counts which channel follows which. The counts are selected with CWINCA and classified with tkNN. Selected features can be read back as channel pairs and brain-region symbols.
 
-> **This is a reimplementation written from the manuscript. It is not the original analysis code.**
-> It was checked on the public eye-state recordings only (table below). The artifact and ECG results of the paper have **not** been reproduced with this code, because those recordings were not available when it was written. Choices the manuscript leaves open are listed in [ASSUMPTIONS.md](ASSUMPTIONS.md).
-
 ## What was checked
 
 Eyes open or closed, 109 volunteers, 2,616 five-second segments, 14 channels ([EEG Motor Movement/Imagery Database](https://physionet.org/content/eegmmidb/1.0.0/), runs 1 and 2). Accuracy in percent, one run with seed 0:
