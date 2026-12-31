@@ -1,0 +1,30 @@
+{
+  "model": "wavelet_svm",
+  "split": "segment",
+  "inner": "segment",
+  "seed": 0,
+  "correct": 2420,
+  "segments": 2616,
+  "scores": {
+    "accuracy": 92.50764525993884,
+    "macro_precision": 92.50923544540566,
+    "macro_recall": 92.50764525993884,
+    "macro_f1": 92.50757519078259,
+    "weighted_precision": 92.50923544540566,
+    "weighted_f1": 92.50757519078259,
+    "geometric_mean": 92.50713978682637,
+    "kappa": 85.01529051987768,
+    "mcc": 85.01688069047282
+  },
+  "interval_95": {
+    "accuracy": [
+      90.86391437308869,
+      94.07492354740062
+    ],
+    "macro_f1": [
+      90.86352613551273,
+      94.07485341662557
+    ]
+  },
+  "seconds": 93.5
+}

@@ -1,0 +1,15 @@
+{
+  "crystalpat": {
+    "correct": 1633,
+    "accuracy": 62.423547400611625
+  },
+  "wavelet": {
+    "correct": 1189,
+    "accuracy": 45.45107033639144
+  },
+  "ttpat": {
+    "correct": 899,
+    "accuracy": 34.36544342507645
+  },
+  "seconds": 11.1
+}

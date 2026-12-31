@@ -1,0 +1,30 @@
+{
+  "model": "raw_ranks",
+  "split": "volunteer",
+  "inner": "volunteer",
+  "seed": 0,
+  "correct": 1799,
+  "segments": 2616,
+  "scores": {
+    "accuracy": 68.7691131498471,
+    "macro_precision": 68.77597224715376,
+    "macro_recall": 68.7691131498471,
+    "macro_f1": 68.7662606310166,
+    "weighted_precision": 68.77597224715376,
+    "weighted_f1": 68.7662606310166,
+    "geometric_mean": 68.76247262987116,
+    "kappa": 37.53822629969419,
+    "mcc": 37.54508477045791
+  },
+  "interval_95": {
+    "accuracy": [
+      65.67278287461774,
+      71.90366972477065
+    ],
+    "macro_f1": [
+      65.67269208348297,
+      71.86660584417562
+    ]
+  },
+  "seconds": 39.1
+}

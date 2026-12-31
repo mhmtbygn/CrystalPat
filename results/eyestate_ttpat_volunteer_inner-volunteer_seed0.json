@@ -1,0 +1,30 @@
+{
+  "model": "ttpat",
+  "split": "volunteer",
+  "inner": "volunteer",
+  "seed": 0,
+  "correct": 1849,
+  "segments": 2616,
+  "scores": {
+    "accuracy": 70.68042813455658,
+    "macro_precision": 71.075122273164,
+    "macro_recall": 70.68042813455658,
+    "macro_f1": 70.54250842152476,
+    "weighted_precision": 71.075122273164,
+    "weighted_f1": 70.54250842152476,
+    "geometric_mean": 70.34843999982357,
+    "kappa": 41.36085626911314,
+    "mcc": 41.753684943830315
+  },
+  "interval_95": {
+    "accuracy": [
+      67.43119266055045,
+      73.81498470948013
+    ],
+    "macro_f1": [
+      67.22231611089373,
+      73.69153282216024
+    ]
+  },
+  "seconds": 59.4
+}

@@ -1,0 +1,30 @@
+{
+  "model": "ttpat",
+  "split": "segment",
+  "inner": "segment",
+  "seed": 0,
+  "correct": 2223,
+  "segments": 2616,
+  "scores": {
+    "accuracy": 84.97706422018348,
+    "macro_precision": 85.11171429024064,
+    "macro_recall": 84.9770642201835,
+    "macro_f1": 84.96264751762314,
+    "weighted_precision": 85.11171429024064,
+    "weighted_f1": 84.96264751762314,
+    "geometric_mean": 84.9206346084854,
+    "kappa": 69.95412844036697,
+    "mcc": 70.0886491697616
+  },
+  "interval_95": {
+    "accuracy": [
+      82.45412844036697,
+      87.34709480122325
+    ],
+    "macro_f1": [
+      82.4375998593375,
+      87.34512577383234
+    ]
+  },
+  "seconds": 59.1
+}

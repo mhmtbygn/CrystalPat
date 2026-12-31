@@ -1,0 +1,30 @@
+{
+  "model": "crystalpat",
+  "split": "volunteer",
+  "inner": "volunteer",
+  "seed": 0,
+  "correct": 1710,
+  "segments": 2616,
+  "scores": {
+    "accuracy": 65.36697247706422,
+    "macro_precision": 65.84852430555556,
+    "macro_recall": 65.36697247706422,
+    "macro_f1": 65.10188071157475,
+    "weighted_precision": 65.84852430555556,
+    "weighted_f1": 65.10188071157475,
+    "geometric_mean": 64.78332710987422,
+    "kappa": 30.733944954128447,
+    "mcc": 31.211782185934567
+  },
+  "interval_95": {
+    "accuracy": [
+      61.88837920489296,
+      68.92201834862385
+    ],
+    "macro_f1": [
+      61.426724177110955,
+      68.7181289411785
+    ]
+  },
+  "seconds": 86.5
+}
